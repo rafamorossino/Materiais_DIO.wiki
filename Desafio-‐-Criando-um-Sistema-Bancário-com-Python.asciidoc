@@ -1,9 +1,9 @@
-Welcome to the Materiais_DIO wiki!
-Online Python compiler (interpreter) to run Python online.
-Write Python 3 code in this online editor and run it.
+#Welcome to the Materiais_DIO wiki!
+#Online Python compiler (interpreter) to run Python online.
+#Write Python 3 code in this online editor and run it.
 
-Programa escrito como atividade do bootcampo "Potência Tech powered by iFood | Ciências de Dados com Python", ministrado Digital Innovation One - DIO.
-Programa escrito em compilador online "https://www.programiz.com/python-programming/online-compiler"
+#Programa escrito como atividade do bootcampo "Potência Tech powered by iFood | Ciências de Dados com Python", ministrado Digital Innovation One - DIO.
+#Programa escrito em compilador online "https://www.programiz.com/python-programming/online-compiler"
 
 
 menu = '''
